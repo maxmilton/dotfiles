@@ -3,6 +3,14 @@
 # default value, so the existing values must be included too.
 # https://github.com/helix-editor/helix/blob/master/languages.toml
 
+[language-server.codebook]
+command = "codebook-lsp"
+args = ["serve"]
+
+[language-server.harper-ls]
+command = "harper-ls"
+args = ["--stdio"]
+
 [language-server.biome]
 command = "bunx"
 args = ["--no-install", "biome", "lsp-proxy"]
@@ -58,7 +66,16 @@ inlayHints.propertyDeclarationTypes.enabled = true
 inlayHints.variableTypes.enabled = true
 
 [[language]]
+name = "git-commit"
+language-servers = ["codebook", "harper-ls"]
+
+[[language]]
+name = "jjdescription"
+language-servers = ["codebook", "harper-ls"]
+
+[[language]]
 name = "markdown"
+language-servers = ["codebook", "harper-ls"]
 text-width = 80
 soft-wrap = { wrap-at-text-width = true }
 
@@ -75,6 +92,7 @@ language-servers = [
   { name = "oxlint", except-features = ["format"] },
   { name = "oxfmt", only-features = ["format"] },
   # "bun",
+  "codebook",
 ]
 auto-format = true
 
@@ -86,8 +104,21 @@ language-servers = [
   { name = "oxlint", except-features = ["format"] },
   { name = "oxfmt", only-features = ["format"] },
   # "bun",
+  "codebook",
 ]
 auto-format = true
+
+[[language]]
+name = "json"
+language-servers = ["codebook"]
+
+[[language]]
+name = "jsonc"
+language-servers = ["codebook"]
+
+[[language]]
+name = "zig"
+language-servers = ["zls", "codebook"]
 
 # Fall back to ini for any undefined .conf file
 # TODO: Periodically check upstream languages.toml for "conf" language
