@@ -1,6 +1,6 @@
 {
   "dependencies": {
-    "npm": "12.2.1",
+    "npm": "12.2.3",
     "typescript": "7.0.2"
   }
 }
