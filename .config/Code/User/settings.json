@@ -83,6 +83,7 @@
   "files.watcherExclude": {
     "**/.*cache": true,
     "**/.*cache/**": true,
+    "**/.claude/worktrees/**": true,
     "**/.git/objects/**": true,
     "**/.git/subtree-cache/**": true,
     "**/.jj/**": true,
@@ -106,6 +107,7 @@
   },
   "search.exclude": {
     "**/.*cache": true,
+    "**/.claude/worktrees": true,
   },
   "search.seedWithNearestWord": true,
   "search.smartCase": true,
@@ -117,6 +119,7 @@
   "git.enableCommitSigning": true,
   "git.mergeEditor": false,
   "git.openRepositoryInParentFolders": "always",
+  "git.repositoryScanIgnoredFolders": ["node_modules", ".claude/worktrees"],
   "git.suggestSmartCommit": false,
   "scm.alwaysShowRepositories": true,
   "debug.allowBreakpointsEverywhere": false,
