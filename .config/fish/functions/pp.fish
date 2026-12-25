@@ -49,6 +49,13 @@ function pp --description 'Update system'
             --cachedir /var/cache/pacman/pkg; or return
     end
 
+    # if test -d /home/max/.machines/office
+    #     __pp_msg 'Updating office container'
+    #     sudo paru -Su \
+    #         --sysroot /home/max/.machines/office \
+    #         --cachedir /var/cache/pacman/pkg; or return
+    # end
+
     # if test -d /home/max/.machines/vms
     #     __pp_msg 'Updating vms container'
     #     sudo paru -Su \
