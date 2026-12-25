@@ -33,6 +33,10 @@ display-inlay-hints = true
 [keys.normal]
 C-s = ":w"
 "C-/" = "toggle_comments"
+F8 = [
+  ':open "%sh{echo $XDG_RUNTIME_DIR}/helix-bridge.hxb"',
+  ':buffer-close "%sh{echo $XDG_RUNTIME_DIR}/helix-bridge.hxb"',
+]
 
 [keys.normal.space]
 i = ":toggle whitespace.render all none"
