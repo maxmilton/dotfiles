@@ -57,6 +57,7 @@ ln -vbs "${script_dir}/.config/fish/functions/ggg.fish" ~/.config/fish/functions
 # ln -vbs "${script_dir}/.config/fish/functions/ggpp.fish" ~/.config/fish/functions/ggpp.fish
 # ln -vbs "${script_dir}/.config/fish/functions/gz.fish" ~/.config/fish/functions/gz.fish
 ln -vbs "${script_dir}/.config/fish/functions/hh.fish" ~/.config/fish/functions/hh.fish
+ln -vbs "${script_dir}/.config/fish/functions/hx.fish" ~/.config/fish/functions/hx.fish
 # ln -vbs "${script_dir}/.config/fish/functions/kbd-color.fish" ~/.config/fish/functions/kbd-color.fish
 ln -vbs "${script_dir}/.config/fish/functions/kk.fish" ~/.config/fish/functions/kk.fish
 ln -vbs "${script_dir}/.config/fish/functions/lsport.fish" ~/.config/fish/functions/lsport.fish

@@ -18,7 +18,7 @@ abbr rr 'rg -uuS -C1 -M80 --max-columns-preview'
 abbr rrr 'rg -S -C1 --iglob=!node_modules'
 abbr curl "curl -vv -H 'Cache-Control: no-cache'"
 abbr ip 'ip -c'
-abbr h helix
+abbr h hx
 abbr p paru
 abbr po podman
 abbr mm 'mpv --no-video'

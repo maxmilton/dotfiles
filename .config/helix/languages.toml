@@ -11,15 +11,13 @@ args = ["serve"]
 command = "harper-ls"
 args = ["--stdio"]
 
+# [language-server.harper-ls.config.harper-ls]
+# dialect = "Australian"
+# diagnosticSeverity = "hint"
+
 [language-server.helix-bridge]
 command = "helix-bridge"
 args = ["serve"]
-
-[[language]]
-name = "helix-bridge"
-scope = "source.helix-bridge"
-file-types = ["hxb"]
-language-servers = ["helix-bridge"]
 
 [language-server.biome]
 command = "bunx"
@@ -74,6 +72,21 @@ inlayHints.parameterTypes.enabled = true
 inlayHints.parameterNames.enabled = "all"
 inlayHints.propertyDeclarationTypes.enabled = true
 inlayHints.variableTypes.enabled = true
+
+[[language]]
+name = "helix-bridge"
+scope = "source.helix-bridge"
+file-types = ["hxb"]
+language-servers = ["helix-bridge"]
+
+# Use together with ~/.config/fish/functions/hx.fish
+[[language]]
+name = "text"
+scope = "text.plain"
+language-id = "plaintext"
+file-types = ["txt"]
+roots = []
+language-servers = ["harper-ls"]
 
 [[language]]
 name = "git-commit"
