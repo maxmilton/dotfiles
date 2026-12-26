@@ -1,0 +1,10 @@
+extends: existence
+message: "Replace '%s' with a specific, supported claim if used promotionally."
+level: suggestion
+ignorecase: true
+tokens:
+  - cutting-edge
+  - game-changing
+  - best-in-class
+  - unparalleled performance
+  - seamless integration

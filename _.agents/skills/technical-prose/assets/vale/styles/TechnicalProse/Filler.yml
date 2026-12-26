@@ -1,0 +1,10 @@
+extends: existence
+message: "Consider deleting '%s' if it adds no information."
+level: suggestion
+ignorecase: true
+tokens:
+  - it is important to note that
+  - it is worth mentioning that
+  - in today's fast-paced world
+  - without further ado
+  - needless to say
