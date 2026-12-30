@@ -42,3 +42,9 @@ F8 = [
 i = ":toggle whitespace.render all none"
 W = ":toggle soft-wrap.enable"
 H = ":toggle lsp.display-inlay-hints"
+# TODO: Remove wrapping array once PR lands: https://github.com/helix-editor/helix/pull/3958
+# Copy relative path to Git root or cwd
+A-y = [':sh set -- "%{buffer_name}"; prefix=$(git -C "$(dirname -- "$1")" rev-parse --show-prefix 2>/dev/null) && set -- "$prefix${1##*/}"; wl-copy -- "$1"']
+# Copy absolute path
+A-Y = [':sh realpath -ms -- "%{buffer_name}" | wl-copy -n']
+A-f = [':echo %sh{bun fmt "%{buffer_name}"}', ":reload"]
