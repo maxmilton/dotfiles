@@ -58,8 +58,8 @@ jobs:
       - name: Install fish
         env:
           # renovate: depName=fish-shell/fish-shell
-          FISH_VERSION: 4.9.3
-          FISH_SHA256: 8f643d10ad1abb0ef7072764c01ceb5cf61b2d373fda400cf60f0bad69b7e095
+          FISH_VERSION: 4.10.0
+          FISH_SHA256: 94536e26ee0edfc849ca6fa51dd43250365d3f26f17340a1d54af1749c8ffae6
         run: |
           tool_dir="$RUNNER_TEMP/fish"
           mkdir -p "$tool_dir"
